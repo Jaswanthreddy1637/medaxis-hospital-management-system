@@ -1,0 +1,56 @@
+:root {
+  /* ── Surface & Canvas Palette (Midnight Navy & Arctic Cerulean) ── */
+  --bg-canvas: #f4f7fb;
+  --bg-surface: #ffffff;
+  --bg-subtle: #e9eff6;
+  --bg-dark: #0b192c;
+  --bg-dark-card: #10233d;
+  --bg-dark-elevated: #163052;
+  --header-bg: rgba(255, 255, 255, 0.92);
+  --hero-bg: #ffffff;
+  --hero-glow-1: rgba(2, 132, 199, 0.12);
+  --hero-glow-2: rgba(56, 189, 248, 0.1);
+
+  /* ── Brand & Accent Palette ── */
+  --brand-primary: #0284c7;
+  --brand-secondary: #2563eb;
+  --brand-hover: #0369a1;
+  --brand-soft: #e0f2fe;
+  --brand-border: rgba(2, 132, 199, 0.24);
+  --brand-light-ink: #7dd3fc;
+  --brand-shadow: rgba(2, 132, 199, 0.24);
+  --accent-warm: #d97706;
+  --accent-warm-soft: #fef3c7;
+
+  /* ── Typography Ink ── */
+  --ink-primary: #0f172a;
+  --ink-secondary: #334155;
+  --ink-muted: #64748b;
+  --ink-inverse: #f8fafc;
+  --ink-dark-muted: #b8cde0;
+
+  /* ── Semantic Clinical Statuses (Shared Across All 7 Portals) ── */
+  --status-emergency: #e11d48;
+  --status-emergency-bg: #ffe4e6;
+  --status-urgent: #d97706;
+  --status-urgent-bg: #fef3c7;
+  --status-ready: #059669;
+  --status-ready-bg: #d1fae5;
+  --status-info: #0284c7;
+  --status-info-bg: #e0f2fe;
+
+  /* ── Borders, Radii & Elevation ── */
+  --border-subtle: #dce4ee;
+  --border-strong: #c6d2e1;
+  --border-dark: #1e3a5f;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --shadow-sm: 0 4px 14px rgba(11, 25, 44, 0.05);
+  --shadow-lg: 0 22px 48px rgba(11, 25, 44, 0.1);
+
+  /* ── Typography Scale ── */
+  --font-display: "Outfit", "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
